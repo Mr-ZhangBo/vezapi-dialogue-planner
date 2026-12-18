@@ -1,0 +1,19 @@
+{
+    "name": "vezapi/dialogue-planner",
+    "description": "Plan multi-speaker ElevenLabs V4 requests offline, keep scenes intact and estimate VezAPI credit holds per job and speaker.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["dialogue", "text-to-speech", "elevenlabs", "budgeting"],
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "VezApi\\Dialogue\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests/run.php"
+    }
+}
